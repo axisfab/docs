@@ -1,20 +1,30 @@
-.. AxisFab documentation master file, created by
-   sphinx-quickstart on Wed Feb 25 11:21:35 2026.
-   You can adapt this file completely to your liking, but it should at least
-   contain the root `toctree` directive.
+AXISFAB
+=======
 
-AxisFab documentation
-=====================
+AI · Robotics · IoT Technology Core
+----------------------------------
 
-AI · Robotics · IoT 기술의 중심
-Welcome to **AXISFAB** documentation.
+**AXISFAB** builds intelligent systems at the core of AI, Robotics, and IoT.
 
-Add your content using ``reStructuredText`` syntax. See the
-`reStructuredText <https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html>`_
-documentation for details.
+우리는 산업, 교육, 안전 현장을 위한  
+**실제 적용 가능한 지능형 기술**을 연구·개발합니다.
 
+----
+
+Core Areas
+==========
+
+- 🤖 Edge AI & Computer Vision
+- 🌐 Embedded & Industrial IoT
+- 🧠 Intelligent Sensors & Robotics
+- 🏭 Industrial & Safety Systems
+
+----
+
+Documentation
+=============
 
 .. toctree::
    :maxdepth: 2
-   :caption: Contents:
 
+   introduction
